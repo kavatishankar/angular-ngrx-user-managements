@@ -1,0 +1,15 @@
+{
+  "name": "user-management",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "ng serve",
+    "start:api": "json-server --watch db.json --port 3000 --delay 300",
+    "start:all": "concurrently \"npm run start\" \"npm run start:api\"",
+    "build": "ng build",
+    "test": "ng test"
+  },
+  "devDependencies": {
+    "json-server": "^0.17.0",
+    "concurrently": "^7.0.0"
+  }
+}
